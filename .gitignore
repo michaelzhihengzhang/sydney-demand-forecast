@@ -1,0 +1,19 @@
+# Local environments, caches and editor settings
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Historical working copies and local configuration
+/archive/
+.env
+.env.*
+*.pem
+*.key
+*.tmp.json
